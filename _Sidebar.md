@@ -1,4 +1,4 @@
-Nodes
+Nodes Categories
 
 [[API| Nodes List#API]]
 
