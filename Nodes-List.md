@@ -99,13 +99,15 @@ Refresh all clashes in current document
 ![](assets/Clash-RefreshAllClashTests.png)
 
 ### RenameClashesByGuid
-Rename a clash result by GUID. It's a good idea to use in excel/CSV after exporting the info with GetClashInfo's Clash Name and GUID 
+Rename a clash result by GUID. It's a good idea to use in excel/CSV after exporting the info with GetClashInfo's Clash Name and GUID
+ 
 ![](assets/Clash-RenameClashesByGuid.png)
 
 ***
 ## Comments
 ### GetComment
 Gets Comments list associated with SavedItem: e.g. Clash or Viewpoint
+
 ![](assets/Comment-GetComment.png)
 ***
 ## Excel
@@ -113,14 +115,17 @@ Gets Comments list associated with SavedItem: e.g. Clash or Viewpoint
 Get all the worksheets as a list of strings
 
 ![](assets/Excel-FileWorkSheets.png)
+
 ### ReadFromFile
 Read Excel data. The node takes all used cells in the spreadsheet from the first worksheet available
 
 ![](assets/Excel-ReadFromFile.png)
+
 ### WriteToFile
 Write Excel data. The node takes a List<string> and writes each element in a different cell
 
 ![](assets/Excel-WriteToFile.png)
+
 ***
 ## Input
 
@@ -128,29 +133,37 @@ Write Excel data. The node takes a List<string> and writes each element in a dif
 Slider of doubles with range and steps. Original VPLControl node
 
 ![](assets/Input-DoubleSlider.png)
+
 ### FilePathNode
 File path dialog. Original VPLControl node
 
 ![](assets/Input-FilePathNode.png)
+
 ### IntegerSlider
 Slider of integers with range and steps. Original VPLControl node
 
 ![](assets/Input-IntegerSlider.png)
+
 ### ExportAsCSV
 Export input list content as string to CSV file
 
 ![](assets/Input-ExportAsCSV.png)
+
 ### ReadCSV
 Read content of file and format as CSV input
 
 ![](assets/Input-ReadCSV.png)
+
 ### ReadTextFileNode
 Read text from file. Input is a path.
 
 ![](assets/Input-ReadTextFileNode.png)
+
 ### SaveFile
 Save file dialog. Select where to save a file
+
 ![](assets/Input-SaveFile.png)
+
 ### WriteTextToPath
 Write text to file
 
@@ -162,6 +175,7 @@ Nodes to works with lists.
 
 ### FilterMask
 Filter a list by a boolean mask
+
 ![](assets/List-FilterMask.png)
 
 ### GetItemAtIndex
@@ -176,6 +190,7 @@ Flatten a list by specific level
 
 ### ListTranspose
 Transpose list of lists
+
 ![](assets/List-ListTranspose.png)
 
 ***
@@ -184,10 +199,12 @@ Nodes to work with general Navisworks objects, like documents.
 
 ### CurrentDocument
 Get current Navisworks document
+
 ![](assets/Navisworks-CurrentDocument.png)
 
 ### CurrentModelName
 Get current document's name
+
 ![](assets/Navisworks-CurrentModelName.png)
 
 ### GetValueByCatProp
@@ -197,19 +214,23 @@ Return value of ModelItem property by category (tab name) and property
 
 ### ModelsInDocument
 Get models appended to current document
+
 ![](assets/Navisworks-ModelsInDocument.png)
 
 
 ### RefreshLinks
 Refresh all links (NWC, NWD) in current document
+
 ![](assets/Navisworks-RefreshLinks.png)
 
 ### SaveNWFile
 Save current document as NWF or NWD depending on the extension used on the file path
+
 ![](assets/Navisworks-SaveNWFile.png)
 
 ### SetValueByCatProp
 Write properties to ModelItems into an UserTab. Category is the name of the UserTab
+
 ![](assets/Navisworks-SetValueByCatProp.png)
 
 
@@ -219,18 +240,22 @@ Nodes to works with selections and selected elements in Model.
 
 ### GetSearchSets
 Return all SelectionSets and SearchSets available in current model. SearchSets can be filters using GetAPIParameterValue and quering HasSearch for true
+
 ![](assets/Selection-GetSearchSets.png)
 
 ### GetElementFromSearch
 Returns elements in SearchSet
+
 ![](assets/Selection-GetElementFromSearch.png)
 
 ### GetCurrentSelection
 Returns elements in current selection
+
 ![](assets/Selection-GetCurrentSelection.png)
 
 ### CreateSearchSet
 Create a SearchSet based on a simple search by Category, property and Value
+
 ![](assets/Selection-CreateSearchSets.png)
 
 ***
@@ -244,15 +269,18 @@ Return string all in lower
 
 ### StringToUpper
 Return string in UPPER
+
 ![](assets/String-StringToUpper.png)
 
 
 ### StringContains
 Returns true if string contains specific substring
+
 ![](assets/String-StringContains.png)
 
 ### StringReplace
 Replace substring in string
+
 ![](assets/String-StringReplace.png)
 
 
@@ -262,11 +290,13 @@ Nodes to work with viewpoints
 
 ### GetViewpoints
 Return all viewpoints in current document
+
 ![](assets/Viewpoints-GetViewpoints.png)
 
 
 ### RenameViewpoints
 Rename viewpoint by name string
+
 ![](assets/Viewpoints-RenameViewpoints.png)
 
 ### RenameViewpointsByGUID
@@ -277,4 +307,5 @@ Rename viewpoint by its GUID and new name as strgin. Great to use with a CSV lis
 
 ### ExportViewpoint
 Export viewpoint. Set file path, name and image widht and height
+
 ![](assets/Viewpoints-ExportViewpoint.png)
