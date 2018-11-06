@@ -155,3 +155,126 @@ Save file dialog. Select where to save a file
 Write text to file
 
 ![](assets/Input-WriteTextToPath.png)
+
+***
+## List
+Nodes to works with lists.
+
+### FilterMask
+Filter a list by a boolean mask
+![](assets/List-FilterMask.png)
+
+### GetItemAtIndex
+Get item of list at an specific index
+
+![](assets/List-GetItemAtIndex.png)
+
+### ListFlatten
+Flatten a list by specific level
+
+![](assets/List-ListFlatten.png)
+
+### ListTranspose
+Transpose list of lists
+![](assets/List-ListTranspose.png)
+
+***
+## Navisworks
+Nodes to work with general Navisworks objects, like documents.
+
+### CurrentDocument
+Get current Navisworks document
+![](assets/Navisworks-CurrentDocument.png)
+
+### CurrentModelName
+Get current document's name
+![](assets/Navisworks-CurrentModelName.png)
+
+### GetValueByCatProp
+Return value of ModelItem property by category (tab name) and property
+
+![](assets/Navisworks-GetValueByCatProp.png)
+
+### ModelsInDocument
+Get models appended to current document
+![](assets/Navisworks-ModelsInDocument.png)
+
+
+### RefreshLinks
+Refresh all links (NWC, NWD) in current document
+![](assets/Navisworks-RefreshLinks.png)
+
+### SaveNWFile
+Save current document as NWF or NWD depending on the extension used on the file path
+![](assets/Navisworks-SaveNWFile.png)
+
+### SetValueByCatProp
+Write properties to ModelItems into an UserTab. Category is the name of the UserTab
+![](assets/Navisworks-SetValueByCatProp.png)
+
+
+***
+## Selection
+Nodes to works with selections and selected elements in Model.
+
+### GetSearchSets
+Return all SelectionSets and SearchSets available in current model. SearchSets can be filters using GetAPIParameterValue and quering HasSearch for true
+![](assets/Selection-GetSearchSets.png)
+
+### GetElementFromSearch
+Returns elements in SearchSet
+![](assets/Selection-GetElementFromSearch.png)
+
+### GetCurrentSelection
+Returns elements in current selection
+![](assets/Selection-GetCurrentSelection.png)
+
+### CreateSearchSet
+Create a SearchSet based on a simple search by Category, property and Value
+![](assets/Selection-CreateSearchSets.png)
+
+***
+## String
+Nodes to work with strings (text)
+
+### StringToLower
+Return string all in lower
+
+![](assets/String-StringToLower.png)
+
+### StringToUpper
+Return string in UPPER
+![](assets/String-StringToUpper.png)
+
+
+### StringContains
+Returns true if string contains specific substring
+![](assets/String-StringContains.png)
+
+### StringReplace
+Replace substring in string
+![](assets/String-StringReplace.png)
+
+
+***
+## Viewpoints
+Nodes to work with viewpoints
+
+### GetViewpoints
+Return all viewpoints in current document
+![](assets/Viewpoints-GetViewpoints.png)
+
+
+### RenameViewpoints
+Rename viewpoint by name string
+![](assets/Viewpoints-RenameViewpoints.png)
+
+### RenameViewpointsByGUID
+Rename viewpoint by its GUID and new name as strgin. Great to use with a CSV list of GUIDs/Names
+
+![](assets/Viewpoints-RenameViewpointsByGUID.png)
+
+
+### ExportViewpoint
+Export viewpoint. Set file path, name and image widht and height
+![](assets/Viewpoints-ExportViewpoint.png)
