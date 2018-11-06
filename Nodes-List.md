@@ -1,4 +1,4 @@
-This is a brief descriptions of the default Navisworks nodes included on each category
+This is a brief description of the default Navisworks nodes included on each category
 
 ## API
 **API** nodes provide access to properties inherent to Navisworks and generic classes. They can be used to enhance accessibility to information.
@@ -101,3 +101,57 @@ Refresh all clashes in current document
 ### RenameClashesByGuid
 Rename a clash result by GUID. It's a good idea to use in excel/CSV after exporting the info with GetClashInfo's Clash Name and GUID 
 ![](assets/Clash-RenameClashesByGuid.png)
+
+***
+## Comments
+### GetComment
+Gets Comments list associated with SavedItem: e.g. Clash or Viewpoint
+![](assets/Comment-GetComment.png)
+***
+## Excel
+### FileWorkSheets
+Get all the worksheets as a list of strings
+
+![](assets/Excel-FileWorkSheets.png)
+### ReadFromFile
+Read Excel data. The node takes all used cells in the spreadsheet from the first worksheet available
+
+![](assets/Excel-ReadFromFile.png)
+### WriteToFile
+Write Excel data. The node takes a List<string> and writes each element in a different cell
+
+![](assets/Excel-WriteToFile.png)
+***
+## Input
+
+### DoubleSlider
+Slider of doubles with range and steps. Original VPLControl node
+
+![](assets/Input-DoubleSlider.png)
+### FilePathNode
+File path dialog. Original VPLControl node
+
+![](assets/Input-FilePathNode.png)
+### IntegerSlider
+Slider of integers with range and steps. Original VPLControl node
+
+![](assets/Input-IntegerSlider.png)
+### ExportAsCSV
+Export input list content as string to CSV file
+
+![](assets/Input-ExportAsCSV.png)
+### ReadCSV
+Read content of file and format as CSV input
+
+![](assets/Input-ReadCSV.png)
+### ReadTextFileNode
+Read text from file. Input is a path.
+
+![](assets/Input-ReadTextFileNode.png)
+### SaveFile
+Save file dialog. Select where to save a file
+![](assets/Input-SaveFile.png)
+### WriteTextToPath
+Write text to file
+
+![](assets/Input-WriteTextToPath.png)
