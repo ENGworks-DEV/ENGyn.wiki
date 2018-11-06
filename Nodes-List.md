@@ -1,4 +1,4 @@
-This is a brief descriptions of the default Navisworks nodes included on each category
+This is a brief description of the default Navisworks nodes included on each category
 
 ## API
 **API** nodes provide access to properties inherent to Navisworks and generic classes. They can be used to enhance accessibility to information.
