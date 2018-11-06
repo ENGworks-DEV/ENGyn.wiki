@@ -11,3 +11,11 @@ Nodes Categories
 [[Excel| Nodes List#Excel]]
 
 [[Input| Nodes List#Input]]
+
+[[Navisworks| Nodes List#Navisworks]]
+
+[[Selection| Nodes List#Selection]]
+
+[[String| Nodes List#String]]
+
+[[Viewpoints| Nodes List#Viewpoints]]
