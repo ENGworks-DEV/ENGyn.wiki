@@ -6,8 +6,8 @@ Graphical programming interface based on [TUM.CMS.VPLControl](https://github.com
 
 ***
 
-[[Installation|01   Installation]]
+[[Installation|Installation]]
 
-[[Creating a node|02   Creating a node]]
+[[Creating a node|Creating a node]]
 
 [[List of Nodes|Nodes List]]
