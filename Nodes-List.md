@@ -256,7 +256,28 @@ Returns elements in current selection
 ### CreateSearchSet
 Create a SearchSet based on a simple search by Category, property and Value
 
+![](assets/Nodes/Selection-CreateSearch.png)
+
+### CreateSearch
+Creates a simple search (conditions = value) to be used with "SetSearchRelation" and "CreateSearchSetFromSearch". All inputs are strings, Negate inverts the search .
+
 ![](assets/Nodes/Selection-CreateSearchSets.png)
+
+### SetSearchRelation
+Join two Searchs by concatenation (AND) or group (OR)
+
+![](assets/Nodes/Selection-SetSearchRelation.png)
+
+### CreateSearchSetsFromSearch
+Creates a search set from a search
+
+![](assets/Nodes/Selection-CreateSearchSetsFromSearch.png)
+
+#### Example of use
+Image below shows an example of search set creation from strings. **You can replace the string input with text from Excel/CSV.**
+
+![](assets/Nodes/Selection-GetElementFromSearch-Example.png)
+
 
 ***
 ## String

@@ -18,6 +18,18 @@ The best part? **It's open source!** You can create you own nodes to made custom
 We are collecting feedback to construct new nodes all time. Create an issue/Request at the github or send us an email at innovation(@)engworks.com
 
 ***
+Workflows are made by connecting different nodes,, in order to process the information/action in sequence from left to rig
+Typically, nodes perform specific tasks and include the following parts:
+
+![](assets/Nodes/General-NodeDescription.png)
+
+# Body
+# Title descripting task or action of the node
+# Input/s node (always on the left)
+# Output/s node (always on the right)
+# Most nodes include a description or help accessible by pressing the Help icon on top of the node.
+# If an error occurs, a red rectangle will give you a description of the error.
+
 
 [[Installation|Installation]]
 
