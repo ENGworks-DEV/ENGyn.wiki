@@ -9,6 +9,10 @@ This add-in helps you to automate workflows in **Navisworks** using Dynamo-like 
 
 The best part? **It's open source!** You can create you own nodes to made custom workflows, fork the code or share your ideas so other people can implement them for you!
 
+![](assets/Nodes/General.png)
+
+
+
 ## What can I do with ENGyn?
 **So far, a lot.** Check our [[example|Examples]] for ideas. 
 * Batch rename viewpoints? Sure. 
@@ -18,7 +22,7 @@ The best part? **It's open source!** You can create you own nodes to made custom
 We are collecting feedback to construct new nodes all time. Create an issue/Request at the github or send us an email at innovation(@)engworks.com
 
 ***
-Workflows are made by connecting different nodes,, in order to process the information/action in sequence from left to rig
+Workflows are made by connecting different nodes,, in order to process the information/action in sequence from left to right.
 
 Typically, nodes perform specific tasks and include the following parts:
 
