@@ -9,7 +9,7 @@ This add-in helps you to automate workflows in **Navisworks** using Dynamo-like 
 
 The best part? **It's open source!** You can create you own nodes to made custom workflows, fork the code or share your ideas so other people can implement them for you!
 
-![](assets/Nodes/General.png)
+![](assets/General.png)
 
 
 
