@@ -21,15 +21,16 @@ We are collecting feedback to construct new nodes all time. Create an issue/Requ
 Workflows are made by connecting different nodes,, in order to process the information/action in sequence from left to rig
 Typically, nodes perform specific tasks and include the following parts:
 
+
+
+1. **Body**
+2. **Title** description of task or action of the node
+3. **Input/s** node (always on the left)
+4. **Output/s** node (always on the right)
+5. Most nodes include a **description or help** accessible by pressing the Help icon on top of the node.
+6. If an error occurs, a red rectangle will give you a **description of the error**.
+
 ![](assets/Nodes/General-NodeDescription.png)
-
-1. Body
-2. Title descripting task or action of the node
-3. Input/s node (always on the left)
-4. Output/s node (always on the right)
-5. Most nodes include a description or help accessible by pressing the Help icon on top of the node.
-6. If an error occurs, a red rectangle will give you a description of the error.
-
 
 [[Installation|Installation]]
 
