@@ -21,7 +21,7 @@ We are collecting feedback to construct new nodes all time. Create an issue/Requ
 Workflows are made by connecting different nodes,, in order to process the information/action in sequence from left to rig
 Typically, nodes perform specific tasks and include the following parts:
 
-![](assets/Nodes/General-NodeDescription.png)
+![](assets/Nodes/General-NodeDescription.png){ width=50% }
 
 1. Body
 2. Title descripting task or action of the node
