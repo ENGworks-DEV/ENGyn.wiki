@@ -32,6 +32,11 @@ Typically, nodes perform specific tasks and include the following parts:
 
 ![](assets/Nodes/General-NodeDescription.png)
 
+The workflow follows the path of the nodes connections. Some nodes may have an input named "Object" meaning they don't need an specific input to work but they can be placed after any node to run next.
+
+![](assets/Nodes/General-Connection.png)
+
+
 [[Installation|Installation]]
 
 [[Creating a node|Creating a node]]
